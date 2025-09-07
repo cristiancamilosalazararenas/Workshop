@@ -1,0 +1,4 @@
+Would you use a list or a map to store student grades? Why?
+
+Usaría un mapa porque permite asociar el nombre (o ID) de cada estudiante con su lista de notas. 
+Esto es más organizado y eficiente que crear listas separadas para cada estudiante.
