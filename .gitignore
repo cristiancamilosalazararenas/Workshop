@@ -1,0 +1,27 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de Java
+*.class
+
+# Archivos de C#
+bin/
+obj/
+
+# Archivos de C
+*.o
+*.out
+*.exe
+
+# Archivos de VS Code
+.vscode/
+
+# Archivos temporales
+*.log
+*.tmp
